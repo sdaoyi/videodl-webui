@@ -1,0 +1,29 @@
+# Git / CI
+.git
+.gitignore
+.github
+
+# 本地虚拟环境与缓存
+.venv
+venv
+__pycache__
+*.py[cod]
+*.egg-info
+
+# 运行时数据（由 volume 挂载，无需打包进镜像）
+logs
+videodl_outputs
+*.log
+
+# IDE / 系统
+.vscode
+.idea
+Thumbs.db
+.DS_Store
+
+# 与容器运行无关的文件
+Dockerfile
+.dockerignore
+docker-compose.yml
+run.bat
+start.bat
